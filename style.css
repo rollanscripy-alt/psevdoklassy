@@ -1,0 +1,98 @@
+.button:hover {
+   background-color: #0056b3;
+}
+.input:focus {
+   
+   outline: #0056b3;
+}
+
+  
+  
+
+
+li:first-child {
+   color: aqua;
+}
+
+
+li:last-child {
+  color:blue;
+  
+}
+/* Общие стили для блоков */
+.container {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* 1. Изменение цвета ссылки при наведении (hover) и фокусе (focus) */
+a:hover {
+    color: red;
+}
+
+a:focus {
+    outline: 2px solid orange;
+    color: green;
+}
+
+/* 2. Стили для первого и последнего ребенка в каждом блоке */
+.container :first-child {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.container :first-child {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+/* 3. Изменение внешнего вида нечетных текстовых элементов (p) */
+/* nth-of-type(odd) выбирает 1-й, 3-й и т.д. параграфы внутри блока */
+p:nth-of-type(odd) {
+    background-color: #f0f0f0;
+    color: #333;
+    padding: 5px;
+}
+
+
+        .card {
+            width: 200px;
+            padding: 20px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* 1. Первый дочерний элемент, который меняется при наведении */
+        /* Выбирает первый элемент внутри .card, если на него наведен курсор */
+        .card :first-child:hover {
+            color: #ff4757;
+            transform: scale(1.1);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* 2. Последний дочерний элемент, который находится в фокусе */
+        /* Полезно для кнопок или ссылок в конце блока */
+        .card :last-child:focus {
+            outline: none;
+            background-color: #2ed573;
+            border-color: #27ae60;
+            color: white;
+            box-shadow: 0 0 10px rgba(46, 213, 115, 0.5);
+        }
+
+        h3, p, button {
+            margin: 0;
+            transition: 0.3s;
+        }
+
+        button {
+            padding: 8px;
+            border: 1px solid #ccc;
+            background: #eee;
+            cursor: pointer;
+        }
